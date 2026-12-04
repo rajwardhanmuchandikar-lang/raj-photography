@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0b0b">
+<title>RAJ Photography and films</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0b;--panel:#151515;--ink:#f4f1e9;--muted:#9b978e;--line:#2c2b27;--acid:#e7ff5b}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 42px));margin:auto}.mono{font:10px 'DM Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{font-size:17px;font-weight:800;letter-spacing:-.06em}.logo i{font-style:normal;color:var(--acid)}.brand-name{font-weight:700;letter-spacing:-.045em}nav{display:flex;gap:27px;font-size:11px;color:#c9c5bc}nav a:hover,.social a:hover{color:var(--acid)}.pill{border:1px solid #555;padding:10px 15px;border-radius:30px;font-size:10px}.hero{min-height:570px;display:grid;grid-template-columns:1fr;align-items:center;gap:25px;position:relative;padding:60px 0}.eyebrow{display:flex;gap:10px;align-items:center}.dot{width:7px;height:7px;background:var(--acid);border-radius:50%;box-shadow:0 0 15px #e7ff5b88}.hero>div:first-child{max-width:760px}.hero h1{font-size:clamp(55px,7.4vw,100px);line-height:.94;letter-spacing:-.09em;margin:25px 0}.hero h1 em{font-style:normal;color:var(--acid)}.hero p{max-width:440px;color:#aaa69e;line-height:1.9;font-size:14px}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{display:inline-block;background:var(--acid);color:#10110b;padding:14px 20px;font-size:11px;font-weight:800;border:1px solid var(--acid);border-radius:2px;cursor:pointer}.btn.outline{background:transparent;color:var(--ink);border-color:#555}.art{height:450px;display:grid;place-items:center;position:relative}.orbit{position:absolute;width:370px;height:370px;border:1px solid #303127;border-radius:50%}.orbit:before,.orbit:after{content:'';position:absolute;inset:35px;border:1px solid #292b22;border-radius:50%}.orbit:after{inset:75px}.hero-camera{width:min(520px,100%);height:430px;z-index:2;position:relative;display:grid;place-items:center;filter:drop-shadow(0 35px 35px #000b);overflow:visible}.hero-camera iframe{width:100%;height:100%;border:0;background:transparent;display:block;color-scheme:dark}
+.hero-camera{background:transparent}
+#camera3D{background:transparent!important}.model-credit{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);font:8px 'DM Mono',monospace;letter-spacing:.12em;color:#8d9298;white-space:nowrap;pointer-events:none;text-shadow:0 1px 4px #000}.camera-glow{position:absolute;width:220px;height:220px;border-radius:50%;background:#b8d9ff14;filter:blur(35px);z-index:0}.orbit{box-shadow:0 0 70px #a6c9ff0a,inset 0 0 60px #a6c9ff08}.tag{letter-spacing:.08em}.art:after{content:'ZV-E10  /  16–50mm';position:absolute;bottom:36px;left:50%;transform:translateX(-50%);font:9px 'DM Mono',monospace;letter-spacing:.18em;color:#747b84;white-space:nowrap}.hint{letter-spacing:.12em}.tag{position:absolute;z-index:3;top:25px;left:0;background:#171811;border:1px solid #44452e;color:var(--acid);padding:11px;font:10px 'DM Mono'}.hint{position:absolute;bottom:5px;right:0}.scroll{position:absolute;bottom:22px;left:0}.section{padding:100px 0;border-top:1px solid var(--line)}.head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:45px}.head h2,.contact h2{font-size:clamp(38px,5vw,64px);line-height:1;letter-spacing:-.075em;margin:12px 0 0}.intro{max-width:350px;color:var(--muted);font-size:13px;line-height:1.8}.about{display:grid;grid-template-columns:1fr 1fr;gap:70px}.copy{font-size:16px;line-height:1.9;color:#c7c2b8}.copy strong{color:var(--ink)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{background:var(--panel);border:1px solid var(--line);padding:23px;min-height:130px}.fact b{font-size:26px;display:block;margin-bottom:10px}.fact span{font-size:11px;line-height:1.6;color:var(--muted)}.camera{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.camera-art{min-height:430px;height:430px;display:grid;place-items:center;background:radial-gradient(circle,#292d31 0%,#17191b 58%,#101010 100%);border:1px solid var(--line);position:relative;overflow:hidden}.camera-art .orbit{width:330px;height:330px;z-index:0}.camera-art .hero-camera{width:100%;height:390px;max-width:520px}.camera-art .tag{top:18px;left:18px}.camera-art .hint{bottom:14px;right:18px;z-index:4}.camera-art .camera-glow{z-index:0}.camera-art .model-credit{bottom:12px}.bodycam{width:245px;height:150px;border:3px solid #555;border-radius:16px;background:linear-gradient(145deg,#393939,#101010 65%,#292929);position:relative;box-shadow:0 25px 35px #0009}.bodycam:before{content:'';position:absolute;top:-23px;left:45px;width:95px;height:24px;background:#242424;border:2px solid #555;border-bottom:0;border-radius:8px 8px 0 0}.lens{position:absolute;width:122px;height:122px;top:11px;left:58px;border-radius:50%;border:8px solid #666;background:radial-gradient(circle,#111 0 18%,#34414a 19% 25%,#090a0b 26% 43%,#555 44% 49%,#171717 50%)}.sony{position:absolute;right:14px;top:12px;font-size:9px}.specs{display:grid;grid-template-columns:1fr 1fr;margin-top:25px;border-top:1px solid var(--line)}.spec{padding:16px 0;border-bottom:1px solid var(--line)}.spec small{display:block;color:var(--muted);font:10px 'DM Mono';margin-bottom:8px}.spec b{font-size:13px}.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.work{grid-column:span 4;min-height:280px;position:relative;overflow:hidden;background:#191919;border:1px solid var(--line)}.work:nth-child(1),.work:nth-child(4),.work:nth-child(6){grid-column:span 7}.work:nth-child(2),.work:nth-child(3),.work:nth-child(5){grid-column:span 5}.work img{width:100%;height:100%;min-height:280px;object-fit:cover;display:block;filter:saturate(.8);transition:.5s}.work:hover img{transform:scale(1.05);filter:saturate(1)}.work:after{content:'';position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#000c)}.label{position:absolute;bottom:18px;left:20px;z-index:2}.label b{display:block;font-size:22px;letter-spacing:-.05em}.label small{font:9px 'DM Mono';color:#ddd}.demo{margin-top:18px}.contact{background:#111}.contactgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px}.contact h2 span{color:var(--acid)}.contact p{max-width:340px;color:var(--muted);font-size:14px;line-height:1.8}.form{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:9px}.field.full{grid-column:1/-1}.field label{font:10px 'DM Mono';color:var(--muted);text-transform:uppercase}.field input,.field select{width:100%;padding:15px;background:#191919;border:1px solid #393939;color:var(--ink);outline:none}.field input:focus,.field select:focus{border-color:var(--acid)}.form button,.fine{grid-column:1/-1}.fine{font-size:10px;color:#777;line-height:1.6}.footer{padding:32px 0;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line)}.social{display:flex;gap:10px;flex-wrap:wrap}.social a{border:1px solid #444;padding:11px 15px;border-radius:30px;font-size:10px}.copyright{margin-top:8px;color:#777;font:9px 'DM Mono'}
+
+/* Multi-photo category galleries */
+.work{padding:0;text-align:left;color:inherit;font:inherit;cursor:pointer;appearance:none}.work:focus-visible,.gallery-close:focus-visible{outline:2px solid var(--acid);outline-offset:4px}.work .label{right:12px}.gallery-modal{position:fixed;inset:0;z-index:50;background:#050505ed;backdrop-filter:blur(12px);display:none;align-items:center;justify-content:center;padding:24px}.gallery-modal.open{display:flex}.gallery-panel{width:min(1050px,100%);max-height:min(88vh,900px);overflow:auto;background:#111;border:1px solid #393932;padding:25px}.gallery-modal-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:20px}.gallery-modal-head h3{font-size:clamp(30px,5vw,48px);letter-spacing:-.07em;margin:8px 0 0}.gallery-close{width:42px;height:42px;border:1px solid #555;background:transparent;color:var(--ink);font-size:30px;line-height:1;cursor:pointer}.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.gallery-photo{margin:0;background:#1a1a1a;min-height:170px;overflow:hidden;border:1px solid #303030}.gallery-photo img{display:block;width:100%;height:100%;min-height:170px;max-height:330px;object-fit:cover;transition:transform .4s}.gallery-photo:hover img{transform:scale(1.035)}.gallery-modal-foot{margin:20px 0 0}.gallery-empty{grid-column:1/-1;color:var(--muted);line-height:1.8;padding:25px;background:#191919;border:1px dashed #444}.gallery-photo{cursor:zoom-in}.gallery-photo.expanded{grid-column:1/-1}.gallery-photo.expanded img{max-height:70vh;object-fit:contain;background:#080808}
+@media(max-width:760px){.gallery-modal{padding:10px}.gallery-panel{padding:16px;max-height:92vh}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.gallery-photo,.gallery-photo img{min-height:135px}.gallery-photo img{max-height:230px}}
+
+@media(max-width:760px){.wrap{width:calc(100% - 32px)}header{height:65px}nav{display:none}.hero{grid-template-columns:1fr;padding:40px 0 65px}.art{height:330px;grid-row:1}.orbit{width:285px;height:285px}.hero-camera{width:100%;height:310px}.art:after{bottom:18px}.hero>div:first-child{max-width:760px}.hero h1{font-size:clamp(56px,15vw,80px)}.scroll{display:none}.section{padding:72px 0}.head{display:block;margin-bottom:30px}.intro{margin-top:16px}.about,.camera,.contactgrid{grid-template-columns:1fr;gap:30px}.camera-art{height:350px;min-height:350px}.camera-art .hero-camera{height:320px}.camera-art .orbit{width:270px;height:270px}.camera-art .hint{font-size:8px;right:10px;bottom:8px}.work,.work:nth-child(n){grid-column:span 6;min-height:210px}.work img{min-height:210px}.label{left:12px;bottom:13px}.label b{font-size:17px}.label small{font-size:8px}.form{grid-template-columns:1fr}.field.full,.form button,.fine{grid-column:1}.footer{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Dedicated video and short-film portfolio */
+.film-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.film-card{min-width:0;background:var(--panel);border:1px solid var(--line);overflow:hidden}
+.film-player{display:block;width:100%;aspect-ratio:16/9;background:#050505;object-fit:cover}
+.film-meta{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:18px 20px}
+.film-meta h3{font-size:20px;letter-spacing:-.05em;margin:7px 0 0}
+.film-kind{font:9px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right}
+.film-instructions{margin-top:18px;color:var(--muted);font-size:11px;line-height:1.8}
+@media(max-width:760px){.film-grid{grid-template-columns:1fr}.film-meta{padding:15px}}
+
+
+/* Pricing packages */
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:14px}
+.price-card{min-height:220px;padding:24px;background:linear-gradient(145deg,#171717,#101010);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;transition:border-color .25s,transform .25s}
+.price-card:hover{border-color:#777;transform:translateY(-4px)}
+.price-card .price-name{font-size:18px;font-weight:700;letter-spacing:-.04em;line-height:1.25}
+.price-card .price-value{font-size:clamp(30px,3vw,40px);font-weight:800;letter-spacing:-.07em;margin:22px 0 8px}
+.price-card .price-value span{font-size:14px;color:var(--muted);font-weight:500;letter-spacing:0}
+.price-card p{font-size:11px;line-height:1.7;color:var(--muted);margin:0}
+.price-note{margin-top:22px;color:var(--muted);font-size:11px;line-height:1.7}
+.price-cta{margin-top:24px}
+
+/* PORTFOLIO - 3:4 PORTRAIT RATIO */
+#portfolio .gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+#portfolio .work,
+#portfolio .work:nth-child(n) {
+    grid-column: span 1;
+    aspect-ratio: 3 / 4;
+    height: auto;
+    min-height: 0;
+}
+
+#portfolio .work img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
+    #portfolio .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+</style></head>
+<body>
+<header class="wrap"><a class="logo" href="#top">RAJ <span class="brand-name">Photography and films</span></a><nav><a href="#story">MY STORY</a><a href="#camera">MY CAMERA</a><a href="#portfolio">PORTFOLIO</a><a href="#pricing">PRICING</a><a href="#films">FILMS</a><a href="#contact">CONTACT</a></nav><a class="pill" href="#contact">LET'S WORK →</a></header>
+<main id="top">
+<section class="wrap hero"><div><div class="eyebrow mono"><i class="dot"></i> PHOTOGRAPHER / VIDEOGRAPHER · KOLHAPUR, INDIA</div><h1>Life, through<br>my <em>lens.</em></h1><p>I’m Raj — a photographer who loves finding stories in ordinary moments. From the streets to portraits, I turn little details into frames worth remembering.</p><div class="actions"><a class="btn" href="#portfolio">EXPLORE MY WORK ↗</a><a class="btn outline" href="#contact">BOOK A SHOOT</a></div></div><div class="scroll mono">SCROLL TO EXPLORE ↓</div></section>
+<section class="section" id="story"><div class="wrap"><div class="head"><div class="mono">01 / THE PERSON BEHIND THE CAMERA<h2>Every frame has<br>a little story.</h2></div><p class="intro">Not just about taking pictures. It’s about noticing what others might walk past.</p></div><div class="about"><div class="copy"><p>Hey, I’m <strong>Raj</strong>, a photographer and visual storyteller from <strong>Kolhapur, India</strong>.</p><p><strong>2025</strong> — that’s when I began exploring photography. What started as curiosity slowly became a way to see the world differently: its people, streets, light, moods and tiny details.</p><p>I’m here because I genuinely love the process — waiting for the right light, finding an interesting frame, experimenting, and learning with every shot. This space is where that journey lives.</p><p class="mono">ONE CAMERA. ENDLESS THINGS TO NOTICE.</p></div><div class="facts"><div class="fact"><b>01</b><span>Started with curiosity.<br>Growing with every frame.</span></div><div class="fact"><b>∞</b><span>Always learning, exploring<br>and experimenting.</span></div><div class="fact"><b>MH-09</b><span>Based in Kolhapur,<br>Maharashtra, India.</span></div><div class="fact"><b>PHOTO + FILM</b><span>Still moments and<br>moving stories.</span></div></div></div></div></section>
+<section class="section" id="camera"><div class="wrap"><div class="head"><div class="mono">02 / MY CREATIVE PARTNER<h2>Meet the gear.</h2></div><p class="intro">The camera is a tool. The vision comes from the person behind it.</p></div><div class="camera"><div class="camera-art" id="cameraArt"><div class="orbit"></div><div class="tag">INTERACTIVE 3D MODEL_</div><div class="camera-glow"></div><div class="hero-camera" id="heroCamera" aria-label="Interactive 3D Sony ZV-E10 camera"><iframe id="camera3D" title="Sony ZV-E10 interactive 3D model" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe><div class="model-credit">3D MODEL BY INNIXICATED · CC BY</div></div><div class="hint mono">MOVE LEFT ↔ RIGHT OR DRAG TO ROTATE</div></div><div><div class="mono">MY CURRENT CAMERA</div><h2 style="font-size:clamp(34px,4vw,52px);letter-spacing:-.07em;margin:12px 0">Sony ZV-E10</h2><p style="color:#aaa69e;line-height:1.8;font-size:14px">My everyday creative partner for photography and video. Paired with the 16–50mm kit lens, it lets me explore wide scenes, portraits, details and moving stories.</p><div class="specs"><div class="spec"><small>Camera</small><b>Sony ZV-E10</b></div><div class="spec"><small>Lens</small><b>16–50mm kit lens</b></div><div class="spec"><small>Sensor</small><b>APS-C, 24.2 MP</b></div><div class="spec"><small>Video</small><b>4K recording</b></div></div></div></div></div></section>
+<section class="section" id="portfolio"><div class="wrap"><div class="head"><div class="mono">03 / SELECTED FRAMES<h2>My portfolio.</h2></div><p class="intro">A collection of moments, places, people and products — seen through my lens.</p></div><div class="gallery">
+<button class="work" type="button" data-gallery="street"><img src="C:\Users\Rahul\Desktop\raj_photography_site\images\DSC00260.jpg"alt="Street photography collection"><span class="label"><b>Street</b><small>01 / EVERYDAY STORIES · OPEN GALLERY ↗</small></span></button>
+<button class="work" type="button" data-gallery="portraits"><img src="C:\Users\Rahul\Desktop\raj_photography_site\images\1000098374.jpeg"><span class="label"><b>Portraits</b><small>02 / PEOPLE & PERSONALITY · OPEN GALLERY ↗</small></span></button>
+<button class="work" type="button" data-gallery="landscape"><img src="C:\Users\Rahul\Desktop\raj_photography_site\images\1000031574.jpg"><span class="label"><b>Landscape</b><small>03 / PLACES & LIGHT · OPEN GALLERY ↗</small></span></button>
+<button class="work" type="button" data-gallery="blackwhite"><img src="C:\Users\Rahul\Desktop\raj_photography_site\images\611278949_17860026573574913_355469273839124394_n.heic"><span class="label"><b>Black & White</b><small>04 / LIGHT & SHADOW · OPEN GALLERY ↗</small></span></button>
+<button class="work" type="button" data-gallery="products"><img src="C:\Users\Rahul\Desktop\raj_photography_site\images\SONATA.jpg"><span class="label"><b>Products</b><small>05 / DETAILS THAT SELL · OPEN GALLERY ↗</small></span></button>
+<button class="work" type="button" data-gallery="stories"><img src="C:\Users\Rahul\Desktop\raj_photography_site\images\DSC00139.jpeg"auto=format&fit=crop&w=1200&q=85" alt="Creative photography collection"><span class="label"><b>More stories</b><small>06 / EXPERIMENTS & FILMS · OPEN GALLERY ↗</small></span></button>
+</div><p class="mono demo">SELECT A CATEGORY TO VIEW ITS FULL PHOTO GALLERY. REPLACE THE SAMPLE PHOTOS WITH YOUR OWN IN THE GALLERY DATA BELOW.</p></div></section>
+<div class="gallery-modal" id="galleryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="galleryTitle">
+  <div class="gallery-panel"><div class="gallery-modal-head"><div><div class="mono">RAJ PHOTOGRAPHY / COLLECTION</div><h3 id="galleryTitle">Portraits</h3></div><button class="gallery-close" id="galleryClose" type="button" aria-label="Close gallery">×</button></div><div class="gallery-grid" id="galleryGrid"></div><p class="gallery-modal-foot mono">YOUR MOMENTS. YOUR FRAMES.</p></div>
+</div>
+
+<section class="section" id="pricing"><div class="wrap">
+  <div class="head"><div><div class="mono">04 / SIMPLE, TRANSPARENT RATES</div><h2>Pricing &<br>packages.</h2></div><p class="intro">Straightforward starting prices for portraits, products and films. Have a different idea? Let’s plan a custom package.</p></div>
+  <div class="pricing-grid">
+    <article class="price-card"><div><div class="mono">01 / PHOTOGRAPHY</div><div class="price-name">Portrait Photography</div><div class="price-value">₹499</div><p>10 professionally edited photos</p></div><a class="mono price-cta" href="#contact">BOOK A PORTRAIT ↗</a></article>
+    <article class="price-card"><div><div class="mono">02 / COMMERCIAL</div><div class="price-name">Product Photography</div><div class="price-value">₹999</div><p>Product photoshoot package</p></div><a class="mono price-cta" href="#contact">ENQUIRE NOW ↗</a></article>
+    <article class="price-card"><div><div class="mono">03 / SHORT-FORM VIDEO</div><div class="price-name">Reels & Short Videos</div><div class="price-value">₹999</div><p>Cinematic short-form reel</p></div><a class="mono price-cta" href="#contact">BOOK A REEL ↗</a></article>
+    <article class="price-card"><div><div class="mono">04 / VIDEOGRAPHY</div><div class="price-name">Long-form Videos</div><div class="price-value">₹1,999<span>+</span></div><p>Final quote depends on the project and coverage required</p></div><a class="mono price-cta" href="#contact">DISCUSS YOUR PROJECT ↗</a></article>
+    <article class="price-card"><div><div class="mono">05 / EVENT COVERAGE</div><div class="price-name">Small Events</div><div class="price-value">₹1,999<span>+</span></div><p>Custom coverage for small gatherings and functions</p></div><a class="mono price-cta" href="#contact">CHECK AVAILABILITY ↗</a></article>
+  </div>
+  <p class="price-note">Prices are starting rates. Final pricing may vary depending on location, duration and project requirements.</p>
+</div></section>
+
+<section class="section" id="films"><div class="wrap">
+  <div class="head"><div><div class="mono">05 / MOTION & STORYTELLING</div><h2>Stories in<br>motion.</h2></div><p class="intro">Short films, cinematic reels, travel edits and visual experiments — stories that deserve more than a single frame.</p></div>
+  <div class="film-grid">
+    <article class="film-card"><video class="film-player" controls playsinline preload="none" poster="C:\Users\Rahul\Pictures\Screenshot 2026-12-02 205008.png"><source src="assets/videos/parallel-pictures-film.mp4" type="video/mp4">Your browser does not support HTML video.</video><div class="film-meta"><div><div class="mono">SHORT FILM · 01</div><h3>Parallel Pictures</h3></div><span class="film-kind">Experimental film</span></div></article>
+    <article class="film-card"><video class="film-player" controls playsinline preload="none" poster="C:\Users\Rahul\Pictures\Screenshot 2026-12-02 204943.png"><source src="assets/videos/mahalakshmi-visual-diary.mp4" type="video/mp4">Your browser does not support HTML video.</video><div class="film-meta"><div><div class="mono">VISUAL STORY · 02</div><h3>Mahalakshmi — Visual Diary</h3></div><span class="film-kind">Documentary</span></div></article>
+  </div>
+  <p class="film-instructions">To publish your videos, place your MP4 files in <strong>assets/videos</strong> and use the filenames shown above, or change the video paths and titles in this section. To add another project, duplicate a <strong>film-card</strong> block. You can feature as many films and reels as you like.</p>
+</div></section>
+<section class="section contact" id="contact"><div class="wrap contactgrid"><div><div class="mono">06 / HAVE A PROJECT IN MIND?</div><h2>Let’s make<br>something<br><span>memorable.</span></h2><p>Tell me a little about your idea. Share your details and I’ll get back to you to discuss the shoot.</p></div><form class="form" id="enquiry"><div class="field"><label for="name">Your name</label><input id="name" placeholder="Name" required></div><div class="field"><label for="phone">Phone number</label><input id="phone" type="tel" inputmode="tel" placeholder="+91 ..." required></div><div class="field full"><label for="type">Type of photography</label><select id="type" required><option value="">Choose a service</option><option>Portrait photography</option><option>Street / Event photography</option><option>Landscape photography</option><option>Product photography</option><option>Black & White / Creative</option><option>Videography / Reels</option><option>Other / Not sure yet</option></select></div><button class="btn" type="submit">SEND ENQUIRY ON WHATSAPP ↗</button><div class="fine">Submitting opens WhatsApp with the enquiry details. The client can review the message before sending. This form does not save submissions to a database.</div></form></div></section>
+</main><footer class="wrap footer"><div><a class="logo" href="#top">RAJ <span class="brand-name">Photography and films</span></a><div class="copyright">© 2026 RAJ PHOTOGRAPHY AND FILMS · KOLHAPUR, INDIA</div></div><div class="social"><a href="https://instagram.com/raj__16.exe" target="_blank" rel="noopener">INSTAGRAM ↗</a><a href="https://wa.me/919175856484" target="_blank" rel="noopener">WHATSAPP ↗</a><a href="https://mail.google.com/mail/?view=cm&fs=1&to=rajwardhanmuchandikar%40gmail.com" target="_blank" rel="noopener noreferrer">EMAIL ↗</a></div></footer>
+<script>
+// Add as many photos as you like in each list. Use paths such as
+// "images/portraits/my-photo-01.jpg" after placing the files in those folders.
+const portfolioGalleries={
+  street:{title:'Street photography',photos:[
+  "images/DSC00260.jpg",
+  "images/DSC00237.jpg",
+  "images/DSC00241.jpg",
+  "images/670883347_17875568313574913_9027513056754741163_n.heic",
+  "images/926452285_17938718910404560_89341717057244704_n.heic",
+  "images/1000095937.jpeg",
+  ]},
+  portraits:{title:'Portraits',photos:[
+    "images/1000098374.jpeg",
+    "images/1000097209 (2).jpeg",
+    "images/1000097835.jpeg",
+    "images/1000043526 (1).jpeg"
+  ]},
+  landscape:{title:'Landscape',photos:[
+    "images/1000031574.jpg",
+    "images/1000083119.jpeg",
+    "images/1000083133.jpeg",
+    "images/DSC00135.jpeg"
+  ]},
+  blackwhite:{title:'Black & White',photos:[
+    "images/611278949_17860026573574913_355469273839124394_n.heic",
+    "images/930496304_17938982412404560_42887430631913029_n.heic",
+    "images/DSC00621.jpg",
+    "images/file_00000000d5e071fab34d52cc45765316 (1).jpg",
+    "images/610801461_17860026564574913_3919705955822152830_n.heic",
+    "images/610787305_17860026555574913_2409979804855757476_n.heic"
+  ]},
+  products:{title:'Product photography',photos:[
+    "images/SONATA.jpg",
+    "images/1796378476898.png",
+    "images/1796379320495.png",
+    "images/1796379227100.png",
+    "images/file_00000000c43481f886e8b5eb8711232f~2.jpg"
+  ]},
+  stories:{title:'More stories & films',photos:[
+    "images/DSC00139.jpeg",
+    "images/DSC00148.jpeg",
+    "images/670295377_17876691864574913_1426036308529180328_n.heic",
+    "images/1000062035 (1).jpeg",
+    "images/669926994_17876691873574913_2768622546361973014_n.heic",
+    "images/1000066764.jpeg"
+  ]}
+};
+const galleryModal=document.getElementById('galleryModal');
+const galleryGrid=document.getElementById('galleryGrid');
+const galleryTitle=document.getElementById('galleryTitle');
+function closeGallery(){galleryModal.classList.remove('open');galleryModal.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+document.querySelectorAll('[data-gallery]').forEach(card=>card.addEventListener('click',()=>{
+  const data=portfolioGalleries[card.dataset.gallery];if(!data)return;
+  galleryTitle.textContent=data.title;galleryGrid.innerHTML='';
+  data.photos.forEach((src,index)=>{const figure=document.createElement('figure');figure.className='gallery-photo';const img=document.createElement('img');img.src=src;img.alt=`${data.title} photograph ${index+1}`;img.loading='lazy';figure.appendChild(img);figure.addEventListener('click',()=>figure.classList.toggle('expanded'));galleryGrid.appendChild(figure);});
+  galleryModal.classList.add('open');galleryModal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';document.getElementById('galleryClose').focus();
+}));
+document.getElementById('galleryClose').addEventListener('click',closeGallery);
+galleryModal.addEventListener('click',event=>{if(event.target===galleryModal)closeGallery();});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&galleryModal.classList.contains('open'))closeGallery();});
+</script>
+<script>
+// Load the real Sony ZV-E10 model. If the viewer API is blocked, fall back
+// to Sketchfab's direct embed so the camera is still visible and draggable.
+const art=document.getElementById('cameraArt');
+const cameraFrame=document.getElementById('camera3D');
+const modelUID='6584021eb6da4dafa6972efb7f93f528';
+const embedURL=`https://sketchfab.com/models/${modelUID}/embed?autostart=1&ui_infos=0&ui_controls=1&ui_watermark=1&ui_watermark_link=1&ui_hint=0&ui_help=0&ui_settings=0&ui_fullscreen=0&ui_vr=0&ui_annotations=0&scrollwheel=0&transparent=1&autospin=0&dnt=1`;
+let fallbackStarted=false;
+function showDirectEmbed(){
+  if(fallbackStarted)return;
+  fallbackStarted=true;
+  cameraFrame.src=embedURL;
+  const hint=document.querySelector('.hint');
+  if(hint)hint.textContent='DRAG THE CAMERA TO ROTATE IT 360°';
+}
+// If the API does not become ready, show the native interactive Sketchfab player.
+const fallbackTimer=setTimeout(showDirectEmbed,9000);
+const sketchfabScript=document.createElement('script');
+sketchfabScript.src='https://static.sketchfab.com/api/sketchfab-viewer-1.12.1.js';
+sketchfabScript.onload=()=>{
+  try{
+    const client=new Sketchfab(cameraFrame);
+    client.init(modelUID,{
+      autostart:1,preload:1,transparent:1,ui_infos:0,ui_controls:0,ui_stop:0,
+      ui_watermark:1,ui_watermark_link:1,ui_hint:0,ui_settings:0,
+      ui_help:0,ui_fullscreen:0,ui_vr:0,ui_inspector:0,
+      ui_annotations:0,scrollwheel:0,double_click:0,
+      success(api){
+        api.start();
+        api.addEventListener('viewerready',()=>{
+          clearTimeout(fallbackTimer);
+          api.setUserInteraction(false);
+          api.setCameraEasing('easeOutQuad');
+          api.recenterCamera(()=>{
+            api.getCameraLookAt((err,camera)=>{
+              if(err||!camera)return;
+              const target=camera.target;
+              const dx=camera.position[0]-target[0];
+              const dy=camera.position[1]-target[1];
+              const dz=camera.position[2]-target[2];
+              const radius=Math.sqrt(dx*dx+dy*dy+dz*dz);
+              const baseYaw=Math.atan2(dx,dz);
+              const basePitch=Math.asin(dy/radius);
+              let framePending=false,latestX=.5,latestY=.5;
+              const orbit=()=>{
+                framePending=false;
+                const yaw=baseYaw+(latestX-.5)*Math.PI*2;
+                const pitch=Math.max(-.28,Math.min(.62,basePitch+(.5-latestY)*.55));
+                const flat=radius*Math.cos(pitch);
+                const position=[target[0]+flat*Math.sin(yaw),target[1]+radius*Math.sin(pitch),target[2]+flat*Math.cos(yaw)];
+                api.setCameraLookAt(position,target,.12);
+              };
+              art.addEventListener('pointermove',event=>{
+                const rect=art.getBoundingClientRect();
+                latestX=Math.max(0,Math.min(1,(event.clientX-rect.left)/rect.width));
+                latestY=Math.max(0,Math.min(1,(event.clientY-rect.top)/rect.height));
+                if(!framePending){framePending=true;requestAnimationFrame(orbit)}
+              });
+              art.addEventListener('pointerleave',()=>{
+                latestX=.5;latestY=.5;
+                if(!framePending){framePending=true;requestAnimationFrame(orbit)}
+              });
+            });
+          });
+        });
+      },
+      error(){clearTimeout(fallbackTimer);showDirectEmbed();}
+    });
+  }catch(e){clearTimeout(fallbackTimer);showDirectEmbed();}
+};
+sketchfabScript.onerror=()=>{clearTimeout(fallbackTimer);showDirectEmbed();};
+document.head.appendChild(sketchfabScript);
+// Replace with your WhatsApp number in international format, digits only.
+const WHATSAPP_NUMBER='919175856484';document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('name').value.trim(),phone=document.getElementById('phone').value.trim(),type=document.getElementById('type').value;if(WHATSAPP_NUMBER.includes('X')){alert('Add your WhatsApp number in WHATSAPP_NUMBER near the bottom of index.html first.');return}const msg=`Hello Raj! I'd like to enquire about a shoot.\n\nName: ${name}\nPhone: ${phone}\nType: ${type}`;window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,'_blank','noopener')});
+</script></body></html>
