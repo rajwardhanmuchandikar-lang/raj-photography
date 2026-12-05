@@ -63,20 +63,18 @@
 
 <script>
 
-
 const portfolioGalleries = {
   street: {
-    title: 'Street Photography',
+    title: 'Street photography',
     photos: [
       "images/DSC00260.jpg",
       "images/DSC00237.jpg",
       "images/DSC00241.jpg",
       "images/670883347_17875568313574913_9027513056754741163_n.jpg",
-      "images/926452285_17938718910404560_89341717057244704_n.jpg",
+      "images/926452285_17938718910404560_89341717057244704_n.heic",
       "images/1000095937.jpeg"
     ]
   },
-
   portraits: {
     title: 'Portraits',
     photos: [
@@ -86,7 +84,6 @@ const portfolioGalleries = {
       "images/1000043526 (1).jpeg"
     ]
   },
-
   landscape: {
     title: 'Landscape',
     photos: [
@@ -96,21 +93,19 @@ const portfolioGalleries = {
       "images/DSC00135.jpeg"
     ]
   },
-
   blackwhite: {
     title: 'Black & White',
     photos: [
-      "images/611278949_17860026573574913_355469273839124394_n.jpg",
-      "images/930496304_17938982412404560_42887430631913029_n.jpg",
-      "images/DSC00621.jpg",
-      "images/file_00000000d5e071fab34d52cc45765316 (1).jpg",
-      "images/610801461_17860026564574913_3919705955822152830_n.jpg",
-      "images/610787305_17860026555574913_2409979804855757476_n.jpg"
+    "images/611278949_17860026573574913_355469273839124394_n.jpeg",
+    "images/930496304_17938982412404560_42887430631913029_n.jpeg",
+    "images/DSC00621.jpg",
+    "images/file_00000000d5e071fab34d52cc45765316 (1).jpg",
+    "images/610801461_17860026564574913_3919705955822152830_n.jpeg",
+    "images/610787305_17860026555574913_2409979804855757476_n.jpeg"
     ]
   },
-
   products: {
-    title: 'Product Photography',
+    title: 'Product photography',
     photos: [
       "images/SONATA.jpg",
       "images/1796378476898.png",
@@ -119,9 +114,8 @@ const portfolioGalleries = {
       "images/file_00000000c43481f886e8b5eb8711232f~2.jpg"
     ]
   },
-
   stories: {
-    title: 'More Stories & Films',
+    title: 'More stories & films',
     photos: [
       "images/DSC00139.jpeg",
       "images/DSC00148.jpeg",
@@ -133,93 +127,122 @@ const portfolioGalleries = {
   }
 };
 
-const modal = document.getElementById('galleryModal');
-const grid = document.getElementById('galleryGrid');
-const title = document.getElementById('galleryTitle');
-const closeBtn = document.getElementById('galleryClose');
+const galleryModal = document.getElementById('galleryModal');
+const galleryGrid = document.getElementById('galleryGrid');
+const galleryTitle = document.getElementById('galleryTitle');
 
 function checkImage(src) {
   return new Promise(resolve => {
-    const img = new Image();
-    img.onload = () => resolve(true);
-    img.onerror = () => resolve(false);
-    img.src = src;
+    const image = new Image();
+    image.onload = () => resolve(true);
+    image.onerror = () => resolve(false);
+    image.src = src;
   });
 }
 
-async function openGallery(category) {
-  const data = portfolioGalleries[category];
-  if (!data) return;
+async function findWorkingPhoto(photos) {
+  for (const photo of photos) {
+    if (await checkImage(photo)) return photo;
+  }
+  return null;
+}
 
-  title.textContent = data.title;
-  grid.innerHTML = '<p class="gallery-empty">Loading photographs...</p>';
+// Find a working thumbnail for every portfolio category
+async function setupThumbnails() {
+  for (const card of document.querySelectorAll('[data-gallery]')) {
+    const category = portfolioGalleries[card.dataset.gallery];
+    const thumbnail = card.querySelector('img');
 
-  modal.classList.add('open');
-  modal.setAttribute('aria-hidden', 'false');
-  document.body.style.overflow = 'hidden';
+    if (!category || !thumbnail) continue;
 
-  const photos = [];
+    const workingPhoto = await findWorkingPhoto(category.photos);
 
-  for (const src of data.photos) {
-    if (await checkImage(src)) {
-      photos.push(src);
+    if (workingPhoto) {
+      thumbnail.src = workingPhoto;
+      thumbnail.style.display = 'block';
+    } else {
+      thumbnail.style.display = 'none';
+
+      const message = document.createElement('span');
+      message.className = 'label';
+      message.innerHTML = '<b>Photo coming soon</b><small>UPLOAD PHOTOS TO GITHUB</small>';
+      card.appendChild(message);
     }
   }
-
-  grid.innerHTML = '';
-
-  if (!photos.length) {
-    grid.innerHTML = `
-      <p class="gallery-empty">
-        No photographs found. Please check your image filenames
-        and make sure they are uploaded to the GitHub images folder.
-      </p>`;
-    return;
-  }
-
-  photos.forEach((src, index) => {
-    const figure = document.createElement('figure');
-    figure.className = 'gallery-photo';
-
-    const img = document.createElement('img');
-    img.src = src;
-    img.alt = `${data.title} photograph ${index + 1}`;
-    img.loading = 'lazy';
-
-    figure.appendChild(img);
-
-    figure.addEventListener('click', () => {
-      figure.classList.toggle('expanded');
-    });
-
-    grid.appendChild(figure);
-  });
 }
 
-document.querySelectorAll('[data-gallery]').forEach(card => {
-  card.addEventListener('click', () => {
-    openGallery(card.dataset.gallery);
-  });
-});
+setupThumbnails();
 
 function closeGallery() {
-  modal.classList.remove('open');
-  modal.setAttribute('aria-hidden', 'true');
+  galleryModal.classList.remove('open');
+  galleryModal.setAttribute('aria-hidden', 'true');
   document.body.style.overflow = '';
 }
 
-closeBtn.addEventListener('click', closeGallery);
+document.querySelectorAll('[data-gallery]').forEach(card => {
+  card.addEventListener('click', async () => {
+    const data = portfolioGalleries[card.dataset.gallery];
+    if (!data) return;
 
-modal.addEventListener('click', event => {
-  if (event.target === modal) closeGallery();
+    galleryTitle.textContent = data.title;
+    galleryGrid.innerHTML = '<p class="gallery-empty">Loading photographs...</p>';
+
+    galleryModal.classList.add('open');
+    galleryModal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('galleryClose').focus();
+
+    const availablePhotos = [];
+
+    for (const src of data.photos) {
+      if (await checkImage(src)) {
+        availablePhotos.push(src);
+      }
+    }
+
+    galleryGrid.innerHTML = '';
+
+    if (availablePhotos.length === 0) {
+      galleryGrid.innerHTML =
+        '<p class="gallery-empty">No working photos found in this collection. Check that the image files are uploaded to the GitHub images folder and that their filenames match the code.</p>';
+      return;
+    }
+
+    availablePhotos.forEach((src, index) => {
+      const figure = document.createElement('figure');
+      figure.className = 'gallery-photo';
+
+      const img = document.createElement('img');
+      img.src = src;
+      img.alt = `${data.title} photograph ${index + 1}`;
+      img.loading = 'lazy';
+
+      figure.appendChild(img);
+
+      figure.addEventListener('click', () => {
+        figure.classList.toggle('expanded');
+      });
+
+      galleryGrid.appendChild(figure);
+    });
+  });
+});
+
+document.getElementById('galleryClose')
+  .addEventListener('click', closeGallery);
+
+galleryModal.addEventListener('click', event => {
+  if (event.target === galleryModal) closeGallery();
 });
 
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && modal.classList.contains('open')) {
+  if (
+    event.key === 'Escape' &&
+    galleryModal.classList.contains('open')
+  ) {
     closeGallery();
   }
 });
-
 
 </script>
 
